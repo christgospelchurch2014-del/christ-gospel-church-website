@@ -45,8 +45,8 @@ Most facts come from the church's YouTube channel. A few things were inferred or
 
 - **Address wording.** The site uses "6" and "Cheranma Nagar" as requested. The sign on the building reads "Door No. 6, 6(1), 6(2)" and "Cheran Maa Nagar".
 - **Photo captions.** `front-night.jpg` is captioned as Christmas (it has Christmas stars and a file date of 24 December 2025), and `sanctuary-stage.jpg` as "an anniversary" (it has anniversary decorations).
-- **Second phone, 098656 36486.** Taken from YouTube descriptions.
-- **WhatsApp.** Prayer requests go to 095787 78787. Check that this number uses WhatsApp.
+- **Second phone, +91 98656 36486.** Taken from YouTube descriptions.
+- **WhatsApp.** Prayer requests go to +91 95787 78787. Check that this number uses WhatsApp.
 - **Founding year, 2014.** Worked out from the 12th anniversary in September 2026.
 - **Sunday running order** (8:00 praise, 9:15 Psalms, 10:00 Word, 11:00 fellowship). The 8 to 11 AM time is stated on YouTube. The steps within it are estimated from stream start times.
 - **Pastors' roles and descriptions**, and **the guest list** on the About page.

@@ -9,8 +9,8 @@ window.CGC = {
     mapQuery: 'Christ Gospel Church, Sesi Avenue West, Church Road, Cheran maa Nagar, Coimbatore, Tamil Nadu 641051',
   },
   phones: [
-    { display: '095787 78787', tel: '+919578778787' },
-    { display: '098656 36486', tel: '+919865636486' },
+    { display: '+91 95787 78787', tel: '+919578778787' },
+    { display: '+91 98656 36486', tel: '+919865636486' },
   ],
   // Prayer requests open a WhatsApp chat with this number (country code, no plus sign).
   whatsapp: '919578778787',
